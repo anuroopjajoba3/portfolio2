@@ -56,11 +56,19 @@ const FEATURED_PROJECTS = [
   },
   {
     title: "PaySplit",
-    meta: "Co-founder · LLC, 2026",
+    meta: "Founding Engineer · 2026",
     description: "Fintech platform for payment splitting and expense management. FastAPI and Spring Boot microservices on AWS ECS with Kafka event streaming and Redis caching, LangGraph multi-agent fraud detection with the Claude API, and an XGBoost risk model at 94% accuracy. Stripe and Plaid integrations, currently in sandbox ahead of launch.",
     tags: ["Java", "Spring Boot", "FastAPI", "Kafka", "Redis", "XGBoost", "AWS ECS", "Stripe"],
     github: "https://github.com/anuroopjajoba3/paysplit-backend",
     live: "https://www.paysplit.in",
+  },
+  {
+    title: "Voice Agent",
+    meta: "Fine-tuned LLM pipeline",
+    description: "An open-source LLM fine-tuned end to end on a rented GPU — data preparation, fine-tuning, and evaluation on real test inputs, then deployed as inference endpoints wired into backend systems for voice interactions. Built to work below the API layer, where the model itself is the thing being engineered.",
+    tags: ["Python", "PyTorch", "LLM fine-tuning", "GPU training", "Inference APIs"],
+    github: null,
+    live: null,
   },
   {
     title: "CodeReview.AI",
@@ -493,7 +501,7 @@ const MORE_PROJECTS = [
   <section class="py-20">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-10">
       <div class="reveal zoom">
-        <p class="font-serif text-5xl md:text-6xl"><span class="stat" data-target="11" data-decimals="0">0</span></p>
+        <p class="font-serif text-5xl md:text-6xl"><span class="stat" data-target="12" data-decimals="0">0</span></p>
         <p class="mt-3 font-mono text-[11px] text-mute uppercase tracking-widest">Projects shipped</p>
       </div>
       <div class="reveal zoom">
@@ -543,15 +551,40 @@ const MORE_PROJECTS = [
       </svg>
 
       <div class="reveal from-r grid md:grid-cols-[180px_1fr] gap-2 md:gap-10 py-10">
+        <div class="font-mono text-[12px] text-mute pt-1.5">Aug 2026 — Present<br /><span class="text-mute/60">Part-time</span></div>
+        <div>
+          <h3 class="text-lg font-medium">Software Engineer <span class="text-mute font-normal">· Mercor</span></h3>
+          <p class="mt-3 text-[15px] leading-relaxed text-mute max-w-2xl">
+            Evaluate and annotate real-world TypeScript and backend tasks for frontier models, scoring
+            correctness and spec clarity. Identify edge cases and failure modes in model output, build
+            reproducible minimal repros, and feed fixes back into evaluation datasets and reviewer rubrics.
+          </p>
+        </div>
+      </div>
+
+      <div class="reveal from-l grid md:grid-cols-[180px_1fr] gap-2 md:gap-10 py-10">
+        <div class="font-mono text-[12px] text-mute pt-1.5">Jul 2026 — Present<br /><span class="text-mute/60">Part-time</span></div>
+        <div>
+          <h3 class="text-lg font-medium">AI Expert Contributor, Full-Stack Coding <span class="text-mute font-normal">· Snorkel AI</span></h3>
+          <p class="mt-3 text-[15px] leading-relaxed text-mute max-w-2xl">
+            Author and review full-stack Python and TypeScript changes — including Node.js service
+            endpoints — with a focus on correctness and secure defaults. Build internal eval harnesses,
+            unit tests, and scoring rubrics for LLM workflows, turning messy real-world processes into
+            clear acceptance criteria.
+          </p>
+        </div>
+      </div>
+
+      <div class="reveal from-r grid md:grid-cols-[180px_1fr] gap-2 md:gap-10 py-10">
         <div class="font-mono text-[12px] text-mute pt-1.5">May 2026 — Present<br /><span class="text-mute/60">Part-time</span></div>
         <div>
-          <h3 class="text-lg font-medium">AI Evaluation Task Author &amp; Reviewer <span class="text-mute font-normal">· Handshake AI, Project Dynamo</span></h3>
+          <h3 class="text-lg font-medium">AI Evaluation Engineer <span class="text-mute font-normal">· Handshake AI, Project Dynamo</span></h3>
           <p class="mt-3 text-[15px] leading-relaxed text-mute max-w-2xl">
-            Author and review frontier-agent benchmark tasks before client release — promoted from
-            Contributor to Reviewer. Built a stateful data-validation task that held reference agents
-            to 0/5 at pass@5 while staying provably solvable; as a reviewer, audit verifiers for fairness,
-            difficulty, and reward-hacking across software engineering, finance, ML/CV, and debugging —
-            including catching a verifier flaw that let a stub score 120/120 without implementing any logic.
+            Design Python and TypeScript tasks with automated validation and rubric-based scoring for
+            agent evaluation — promoted from Contributor to Reviewer. Built a stateful data-validation
+            task that held reference agents to 0/5 at pass@5 while staying provably solvable, and found
+            a correctness vulnerability where an agent scored 120/120 without solving the task, shipping
+            a proof-of-concept and driving a fix with regression coverage.
           </p>
         </div>
       </div>
@@ -559,7 +592,7 @@ const MORE_PROJECTS = [
       <div class="reveal from-l grid md:grid-cols-[180px_1fr] gap-2 md:gap-10 py-10">
         <div class="font-mono text-[12px] text-mute pt-1.5">Mar 2025 — Present</div>
         <div>
-          <h3 class="text-lg font-medium">Software Engineer &amp; Co-Founder <span class="text-mute font-normal">· PaySplit</span></h3>
+          <h3 class="text-lg font-medium">Full-Stack SWE &amp; Founding Engineer <span class="text-mute font-normal">· PaySplit</span></h3>
           <p class="mt-3 text-[15px] leading-relaxed text-mute max-w-2xl">
             Building full-stack features end to end — React TypeScript frontend, FastAPI and Spring Boot
             microservices, PostgreSQL schema design, and Redis caching on AWS ECS at 99.9% uptime.
@@ -620,9 +653,9 @@ const MORE_PROJECTS = [
         <p>
           I hold an MS in Information Technology from the University of New Hampshire <span class="text-ink">(May 2026)</span>,
           and before that spent a year and a half shipping production microservices at Infosys.
-          These days I split my time between PaySplit, the fintech startup I co-founded, and
-          independent AI engineering work like adversarial LLM benchmarks and healthcare AI with
-          FHIR-integrated clinical systems.
+          These days I split my time between PaySplit, where I'm the founding engineer, and
+          AI evaluation work at Handshake AI, Snorkel AI, and Mercor — designing the tasks, rubrics,
+          and harnesses that measure how well frontier models actually write software.
         </p>
         <p class="font-mono text-[12px] pt-2">
           AWS Cloud Practitioner · Neural Networks &amp; Deep Learning (DeepLearning.AI) · Building AI Agents (IBM)
@@ -699,7 +732,7 @@ const featuredList = document.getElementById('featured-list');
 FEATURED_PROJECTS.forEach((p, i) => {
   const num = String(i + 1).padStart(2, '0');
   const links = [
-    `<a href="${p.github}" target="_blank" rel="noopener" class="ulink font-mono text-[12px] text-mute hover:text-ink transition-colors">GitHub</a>`,
+    p.github ? `<a href="${p.github}" target="_blank" rel="noopener" class="ulink font-mono text-[12px] text-mute hover:text-ink transition-colors">GitHub</a>` : '',
     p.live ? `<a href="${p.live}" target="_blank" rel="noopener" class="ulink font-mono text-[12px] text-accent">Live ↗</a>` : '',
   ].filter(Boolean).join('<span class="text-mute/40 mx-3">·</span>');
 
